@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "缅币柜台",
+      "hasCanvas": false,
+      "bodyTextLen": 1005,
+      "bodyTextHash": "57bede54ebe3af20f68d2420d759d1d276ed11f5d1b757856a5e0cf49895d813",
+      "bodyTextPrefix": "MMK / USDT 缅币柜台 币安、Bybit、OKX 的场外挂单。USDT 按 1 美元看。 刷新 缅甸时间 12/6 11",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "缅币柜台",
+      "hasCanvas": false,
+      "bodyTextLen": 1005,
+      "bodyTextHash": "57bede54ebe3af20f68d2420d759d1d276ed11f5d1b757856a5e0cf49895d813",
+      "bodyTextPrefix": "MMK / USDT 缅币柜台 币安、Bybit、OKX 的场外挂单。USDT 按 1 美元看。 刷新 缅甸时间 12/6 11",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
